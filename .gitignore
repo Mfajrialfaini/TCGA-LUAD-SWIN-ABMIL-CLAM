@@ -1,0 +1,31 @@
+# Raw WSI
+*.svs
+*.tif
+*.tiff
+
+# Patch / feature data
+Patches/
+Patches_Macenko/
+pt_files/
+h5_files/
+*.h5
+*.hdf5
+
+# Large model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs/temp
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
